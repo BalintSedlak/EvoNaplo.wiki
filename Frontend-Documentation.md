@@ -45,9 +45,9 @@ With these pictures we wanted to make the development early stages more visual a
 
 (insert images later)
 
-Wireframe mocks: (insert link later)
+[Wireframe mocks](https://www.figma.com/file/4QSLeuTIB4R3deBQLOYICE/evoNaplo-Mocks?node-id=0%3A1)
 
-Design mocks: (insert link later)
+[Design mocks](https://www.figma.com/file/4QSLeuTIB4R3deBQLOYICE/evoNaplo-Mocks?node-id=1%3A2)
 
 ## Actual Dependencies  
 * @microsoft/signalr: 6.0.1
