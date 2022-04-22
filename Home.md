@@ -8,6 +8,12 @@ This project was made in the evoCampus program to represent a diary system about
 * Main branch: ![CI](https://github.com/BalintSedlak/EvoNaplo/actions/workflows/CI.yml/badge.svg)
 * Dev branch:  ![CI](https://github.com/BalintSedlak/EvoNaplo/actions/workflows/CI.yml/badge.svg?branch=Dev)
 
+# Configure App
+## Prerequisites:
+* NodeJS
+* EntityFramework Core
+`dotnet tool install --global dotnet-ef`
+
 ## Configure backend:
 
 1. Create appsettings.json under EvoNaplo.WebApp with the following content:
