@@ -25,18 +25,15 @@ This project was made in the evoCampus program to represent a diary system about
 }`
 
 2. Create a migration by executing the following command:
-
 `dotnet ef migrations add EvoNaploMigration --project .\EvoNaplo.Infrastructure --startup-project .\EvoNaplo.WebApp`
 
 3. Update the database by executing the following command:
-
 `dotnet ef database update --project .\EvoNaplo.Infrastructure --startup-project .\EvoNaplo.WebApp`
 
 ## Configure frontend:
 
 Only needed to install the npm packages.
 Open a new terminal and type the following:
-
 `npm install`
 
 © 2021-2022
