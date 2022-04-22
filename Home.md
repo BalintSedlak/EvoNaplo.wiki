@@ -9,12 +9,12 @@ This project was made in the evoCampus program to represent a diary system about
 * Dev branch:  ![CI](https://github.com/BalintSedlak/EvoNaplo/actions/workflows/CI.yml/badge.svg?branch=Dev)
 
 # Configure App
-## Prerequisites:
+## Prerequisites
 * NodeJS
 * EntityFramework Core
 `dotnet tool install --global dotnet-ef`
 
-## Configure backend:
+## Configure backend
 
 1. Create appsettings.json under EvoNaplo.WebApp with the following content:
 `{
@@ -36,7 +36,7 @@ This project was made in the evoCampus program to represent a diary system about
 3. Update the database by executing the following command:
 `dotnet ef database update --project .\EvoNaplo.Infrastructure --startup-project .\EvoNaplo.WebApp`
 
-## Configure frontend:
+## Configure frontend
 
 Only needed to install the npm packages.
 Open a new terminal and type the following:
