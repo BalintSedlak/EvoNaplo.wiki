@@ -10,7 +10,7 @@ This project was made in the evoCampus program to represent a diary system about
 
 ## Configure backend:
 
-1. Create appsettings.json under EvoNaplo.WebApp witht the following content:
+1. Create appsettings.json under EvoNaplo.WebApp with the following content:
 `{
   "Logging": {
     "LogLevel": {
