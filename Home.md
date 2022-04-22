@@ -42,8 +42,6 @@ Only needed to install the npm packages.
 Open a new terminal and type the following:
 `npm install`
 
-© 2021-2022
-
 
 
 
