@@ -41,6 +41,8 @@ This project was made in the evoCampus program to represent a diary system about
 Only needed to install the npm packages.
 Open a new terminal and type the following:
 `npm install`
+If experiencing issues by importing 'react':
+`npm install --dev @types/react`
 
 
 
